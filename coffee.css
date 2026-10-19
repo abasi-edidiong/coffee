@@ -21,24 +21,26 @@
 .logo, .cta{
     flex: 1;
 }
-.cta {
-    display: flex;
-}
-.cta{
+.navbar{
     display: flex;
     gap: 64px;
     font-size: 1.4rem;
     color: #d9b98c;
 }
-.nav a{
+.navbar a{
     color: #d9b98c;
 }
+.cta{
+    display: flex;
+    justify-content: flex-end;
+}
+
 
 .btn{
     background-color: #f9c200;
     color: #4a2a1e;
     padding: 18px 40px;
-    border-radius: 100px;
+    border-radius: 78px;
     font-size: 1.4rem;
 }
 .hero{
@@ -88,11 +90,11 @@
     padding: 10px 20px;
     border-radius: 999px;
     border: 1px solid #e3dbd0;
-    background-color:  #f7f4ef;
+    background:  #f7f4ef;
     color: #4a2a1e;
     cursor: pointer;
 }
-.pill.is-active{background-color: #f9c200; border-radius: ;}
+.pill.is-active{background-color: #f9c200; border-radius: #f9c200;}
 
 .grid{
     width: 100%;

@@ -144,8 +144,42 @@
         grid-template-columns: repeat(2, 1fr);
     }
 }
-@media (max-width::640PX){
+@media (max-width:640PX){
     .grid{
         grid-template-columns: 1fr;
     }
 }
+.rooms{
+    border: gray 1px solid;
+    padding: 10px 0px;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    gap: 34px;
+}
+.start{
+    display: flex;
+    justify-content: space-between;
+    border: #f7f4ef solid 1px;
+    width: 500px;
+    padding: 10px 25px;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+    border: #f7f4ef solid 1px;
+    padding: 10px 25px;
+    width: 500px;
+}
+.space{
+    height: 23px;
+}
+.brown-room{
+    border: #f7f4ef;
+    background: #f7f4ef;
+    width: 610px;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+    

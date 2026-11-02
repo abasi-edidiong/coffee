@@ -1,5 +1,13 @@
 *{
     margin: 0;
     padding: 0;
-    background-image: url(./);
+    text-align: center;
+    background-image: url(./image/nannyhome.jpg);
+}
+.container{
+    
+}
+.container img{
+    width: 55%;
+    background: transparent;
 }

@@ -4,9 +4,10 @@
     text-align: center;
 }
 .container{
-    background-image: url(./image/meme2.png);
+    background-image: url(./image/pppppp.png);
     background-size: cover;
     background-position: center;
+    min-height: 100vh;
 }
 .container img{
     width: 55%;
